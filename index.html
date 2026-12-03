@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odisha Ferro-Chrome to Korea: an export plan you can test</title>
+<style>
+:root{--ink:#14213d;--mut:#5b6475;--line:#dfe3ea;--bg:#f6f7f9;--card:#fff;--acc:#0b6e4f;--acc2:#c8553d;--hi:#e9f5ef;--warn:#fdecea;--blue:#1d4e89}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--ink);color:#fff;padding:22px 28px 16px}
+header h1{margin:0 0 4px;font-size:24px}
+header p{margin:0;color:#c9d1e0;max-width:900px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}
+.kpi{background:rgba(255,255,255,.08);border-radius:8px;padding:8px 12px}
+.kpi b{display:block;font-size:20px}
+.kpi span{font-size:12px;color:#c9d1e0}
+.kpi.neg b{color:#ffb4a2}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:4px;padding:6px 20px;flex-wrap:wrap;align-items:center}
+nav a{color:var(--ink);text-decoration:none;padding:6px 10px;border-radius:6px;font-size:14px}
+nav a:hover{background:var(--bg)}
+nav button{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;padding:20px 28px;max-width:1400px;margin:0 auto}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:18px}
+section h2{margin:0 0 4px;font-size:19px}
+.step{display:inline-block;background:var(--acc);color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;font-size:14px;margin-right:8px}
+.q{color:var(--mut);margin:0 0 12px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:var(--bg);font-weight:600}
+#stTbl td,#stTbl th{white-space:nowrap;padding:6px 5px;font-size:13px}
+table.rules th,table.rules td{text-align:left}
+tr.win td{background:var(--hi);font-weight:600}
+tr.india td{background:#fff8e1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.box{background:var(--bg);border-radius:8px;padding:12px}
+.big{font-size:28px;font-weight:700}
+.note{font-size:12.5px;color:var(--mut)}
+.src{font-size:12px;color:var(--mut);margin-top:8px;border-top:1px dashed var(--line);padding-top:6px}
+label{display:block;font-size:13px;color:var(--mut);margin-top:8px}
+input[type=number]{width:110px;padding:5px 6px;border:1px solid #b9c2d0;border-radius:5px;font:inherit;background:#fffdf3;color:var(--blue);font-weight:600}
+input[type=range]{width:100%}
+.row{display:flex;gap:10px;align-items:center}
+.row output{min-width:46px;font-weight:600;text-align:right}
+button{font:inherit;border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:6px;padding:5px 10px;cursor:pointer}
+button.on,button:hover{background:var(--ink);color:#fff}
+.pill{display:inline-block;padding:2px 9px;border-radius:12px;font-size:12.5px;font-weight:600}
+.ok{background:var(--hi);color:var(--acc)}
+.bad{background:var(--warn);color:var(--acc2)}
+.mid{background:#fff3cd;color:#8a6100}
+.bar{height:14px;background:var(--acc);border-radius:3px}
+.bar.r{background:#8aa1c1}
+.bar.i{background:#e0a800}
+aside{position:sticky;top:56px;align-self:start}
+.summary{background:var(--ink);color:#fff;border-radius:10px;padding:16px}
+.summary h3{margin:0 0 10px;font-size:16px}
+.summary .it{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.15);padding:6px 0;font-size:14px}
+.summary .it b{font-size:15px}
+.summary .neg{color:#ffb4a2}
+.summary .pos{color:#9be3c3}
+.hs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.hs div{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);min-width:150px}
+.hs div b{display:block;font-size:17px}
+details summary{cursor:pointer;color:var(--blue);font-size:13.5px;margin-top:8px}
+ul.chk{list-style:none;padding:0;margin:6px 0}
+ul.chk li{padding:3px 0}
+@media(max-width:1000px){main{grid-template-columns:1fr}aside{position:static}.grid2,.grid3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Odisha High-Carbon Ferro-Chrome: an export plan you can test</h1>
+  <p>Product HS 720241. Six-step export business model (Trade Analytics, Session 8 method). Every number below is either downloaded data (ITC Trade Map 2025, Market Access Map 2026) or an input you can change. Change an input and the whole plan recalculates.</p>
+  <div class="kpis" id="kpis"></div>
+</header>
+<nav>
+  <a href="#s1">1 Product</a><a href="#s2">2 Edge</a><a href="#s3">3 Markets</a><a href="#s4">4 Scorecard</a><a href="#s5">5 How much &amp; money</a><a href="#s6">6 Access</a>
+  <button id="reset" title="Restore all default inputs">Reset to base case</button>
+</nav>
+<main>
+<div>
+
+<section id="s1">
+  <h2><span class="step">1</span>What exactly are we exporting?</h2>
+  <p class="q">Lumpy high-carbon ferro-chromium (60-70% Cr, 6-8% C), the alloy that puts the "stainless" in stainless steel. Made in submerged-arc furnaces from Odisha chrome ore.</p>
+  <div class="hs">
+    <div><span class="note">Chapter</span><b>72</b>Iron &amp; steel</div>
+    <div><span class="note">Heading</span><b>7202</b>Ferro-alloys</div>
+    <div><span class="note">Subheading (world level)</span><b>7202 41</b>Ferro-chromium, &gt; 4% carbon</div>
+    <div><span class="note">India national line</span><b>7202 41 00</b>India only</div>
+  </div>
+  <p class="note">Rule: compare countries at 6 digits; national lines differ (Korea 7202410000, Japan 720241000, EU 7202411000 / 7202419000). Low-carbon FeCr (720249) is excluded.</p>
+</section>
+
+<section id="s2">
+  <h2><span class="step">2</span>Does India have an edge?</h2>
+  <p class="q">Revealed comparative advantage, price position and rivals.</p>
+  <div class="grid3">
+    <div class="box"><span class="note">India's world exports 2025</span><div class="big">$528 m</div>9.4% of world, rank <b>#3</b> of 101 exporters</div>
+    <div class="box"><span class="note">RCA (Balassa)</span><div class="big" id="rcaOut">5.3</div><span id="rcaBand"></span>
+      <label>India share of world 720241 exports (%) <input type="number" id="rcaP" step="0.01"></label>
+      <label>India share of all world exports (%) <input type="number" id="rcaT" step="0.01"></label></div>
+    <div class="box"><span class="note">Unit value ($/t)</span><div class="big">$1,182</div>vs world average $1,176: <b>1.0x</b>. India sells at world price, no premium, no discount.</div>
+  </div>
+  <h3 style="margin:16px 0 4px;font-size:16px">Who are the rivals? Share of world exports and Export Similarity Index (ESI) with India</h3>
+  <table id="rivTbl"></table>
+  <p class="note">ESI = sum over 97 HS-2 chapters of min(India's share, rival's share) x 100. Our check: India-China ESI = 58.0 (class slide: 58.1). South Africa and Kazakhstan sell 61% of the world's FeCr between them; Finland has the export basket most like India's.</p>
+  <div class="box" style="margin-top:8px"><b>What RCA does not say.</b> 5.3 is India's average, earned by Odisha ore. India's exports are falling (-15%/yr trend 2021-25, from $981 m to $528 m) as China buys less and ore supply tightens. The edge is the ore, not the price.</div>
+  <div class="src">Source: ITC Trade Map, exporters of HS 720241, 2025; total and HS-2 exports 2025.</div>
+</section>
+
+<section id="s3">
+  <h2><span class="step">3</span>Scan the markets: who buys ferro-chrome?</h2>
+  <p class="q">Top importers 2025, 5-year growth, price paid and India's foothold.</p>
+  <table id="impTbl"></table>
+  <p class="note">China takes 43% of world imports but buys mainly from Kazakhstan (49%) and South Africa (33%). India is already #2 supplier in Korea (38%) and #1 in Chinese Taipei (32%).</p>
+  <div class="src">Source: ITC Trade Map, importers of HS 720241, 2025 and 2021-25 series; India's exports by destination 2025.</div>
+</section>
+
+<section id="s4">
+  <h2><span class="step">4</span>Score and shortlist: which market first?</h2>
+  <p class="q">Five shortlisted markets, scored 1-5 by written rules set before scoring. Move the weights and watch the winner.</p>
+  <table class="rules">
+    <tr><th>Criterion</th><th>Rule: score 1 &rarr; score 5</th><th>Source</th></tr>
+    <tr><td>Size</td><td>&lt; $100 m &rarr; &gt; $1 bn imports</td><td>Trade Map</td></tr>
+    <tr><td>Growth</td><td>&lt; -15%/yr &rarr; &gt; 10%/yr (2021-25)</td><td>Trade Map</td></tr>
+    <tr><td>Price</td><td>&lt; $1,100/t &rarr; &ge; $1,450/t</td><td>Trade Map</td></tr>
+    <tr><td>Foothold</td><td>India share &lt; 2% &rarr; &gt; 25%</td><td>Trade Map</td></tr>
+    <tr><td>Access</td><td>India pays duty a main rival doesn't &rarr; India's duty below rivals, no remedies</td><td>MacMap</td></tr>
+    <tr><td>Route risk</td><td>via Hormuz / war zone &rarr; &le; 14 days via Malacca</td><td>Sea route</td></tr>
+  </table>
+  <div class="grid2">
+    <div>
+      <b>Weights</b> <span class="note">(rescaled to 100%)</span>
+      <div style="margin:6px 0" id="presets"></div>
+      <div id="wts"></div>
+    </div>
+    <div>
+      <b>Weighted scorecard</b>
+      <table id="scTbl"></table>
+      <div id="winBox" class="box"></div>
+    </div>
+  </div>
+  <h3 style="margin:14px 0 4px;font-size:16px">Robustness: same scores, four exporter personalities</h3>
+  <table id="robTbl"></table>
+  <div class="src">Scores for size, growth, price and foothold are computed from Trade Map data by the rules above; access from MacMap 2026; route from sailing times out of Paradip.</div>
+</section>
+
+<section id="s5">
+  <h2><span class="step">5</span>How much can we sell, and is it worth it?</h2>
+  <p class="q">Bottom-up from the plant, checked against the chosen market's imports. Then unit economics, break-even and a stress test.</p>
+  <div class="grid2">
+    <div class="box">
+      <b>Bottom-up: what can we ship?</b>
+      <label>Tonnes shipped a week</label><div class="row"><input type="range" id="tpw" min="100" max="800" step="10"><output id="tpwO"></output></div>
+      <label>Weeks of supply a year</label><div class="row"><input type="range" id="wks" min="10" max="52" step="1"><output id="wksO"></output></div>
+      <label>FOB price, $ per tonne</label><div class="row"><input type="range" id="price" min="900" max="1700" step="5"><output id="priceO"></output></div>
+      <label>Exchange rate, INR per $ <input type="number" id="fx" step="0.5"></label>
+      <p id="buOut" style="margin:10px 0 0"></p>
+      <p class="note">A 2 x 9 MVA furnace plant makes ~28,800 t a year (~600 t a week). Base case: 450 t a week = 75% use in year 1. Price $1,250 = INR 1.17 lakh/t exw Jajpur (Apr 2026); 2025 Trade Map India&rarr;Korea unit value was $1,163.</p>
+    </div>
+    <div class="box">
+      <b>Top-down: is that realistic?</b>
+      <div id="tdOut"></div>
+      <p class="note">Bands (class rule): under 2% of market = aim higher; 2-10% = ambitious but believable; over 15% = cut the plan.</p>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="box">
+      <b>Unit economics</b>
+      <label>Cost per tonne, INR (all variable costs to FOB Paradip)</label><div class="row"><input type="range" id="cost" min="80000" max="125000" step="250"><output id="costO"></output></div>
+      <details><summary>Build the cost per tonne from inputs</summary>
+        <table id="costTbl"></table>
+        <button id="useBuild">Use this build-up as cost per tonne</button>
+      </details>
+      <label>Fixed costs a year, INR crore</label><div class="row"><input type="range" id="fixed" min="5" max="40" step="0.5"><output id="fixedO"></output></div>
+      <div id="ueOut" style="margin-top:8px"></div>
+    </div>
+    <div class="box">
+      <b>Stress test</b>
+      <table id="stTbl"></table>
+      <label>Price-slump price, $/t <input type="number" id="sP" step="5"></label>
+      <label>Input-cost shock, extra INR per t <input type="number" id="sC" step="100"></label>
+      <label>Demand cut, % of tonnes <input type="number" id="sV" step="1"></label>
+      <p class="note">Price slump = back to 2025 India&rarr;Korea unit value. Input shock = ore +10% and power +INR 0.5/kWh. Demand cut = Korean stainless mills order 20% less.</p>
+    </div>
+  </div>
+  <div class="src">Cost sources: OMC chrome ore auction ~INR 21,800/t (48-50% grade, H1 FY26, BigMint); 2.5 t ore and ~4,500 kWh per t FeCr (IBM Minerals Yearbook); captive power ~INR 4.5/kWh vs grid ~INR 6. Coke, consumables, labour, port and fixed costs are our assumptions.</div>
+</section>
+
+<section id="s6">
+  <h2><span class="step">6</span>Can we get in?</h2>
+  <p class="q">Tariffs for India and two main rivals, trade remedies, non-tariff measures and the route. Pick a market (defaults to the scorecard winner).</p>
+  <div class="row" id="accBtns" style="flex-wrap:wrap"></div>
+  <div class="grid2" style="margin-top:10px">
+    <div>
+      <table id="tarTbl"></table>
+      <div id="accText"></div>
+    </div>
+    <div class="box">
+      <b>Ready for the border?</b> <span class="note">(tick what is done)</span>
+      <ul class="chk" id="chk"></ul>
+      <div id="readyOut"></div>
+    </div>
+  </div>
+  <div class="box" style="margin-top:12px"><b>Risks and Plan B.</b>
+    <ul style="margin:6px 0 0 18px;padding:0">
+      <li><b>Price slump</b> (China/stainless cycle): quarterly price-indexed contracts; keep landed cost below South African material.</li>
+      <li><b>Ore or power cost spike:</b> long-term OMC ore linkage; captive power.</li>
+      <li><b>Korean mills cut orders:</b> Plan B = Japan (0% duty for all, highest price $1,564/t), then Chinese Taipei (India already 32% share).</li>
+      <li><b>EU:</b> stay out until the 4% duty gap (South Africa and Finland pay 0%) and CBAM carbon cost are priced in.</li>
+    </ul>
+  </div>
+  <div class="src">Source: ITC Market Access Map, applied tariffs 2026, trade remedies, NTMs (UNCTAD data); EU Reg. 2025/2351 (ferro-alloy safeguard excludes FeCr); Cogoport indicative India-Busan transit 17-18 days.</div>
+</section>
+<p class="note">Prototype by Naman Garg (DM272055) for GLIM Trade Analytics. Market data downloaded 3 Dec 2026; cost items marked as assumptions are estimates and must be verified before quoting a buyer.</p>
+</div>
+
+<aside>
+  <div class="summary" id="summary"></div>
+  <p class="note" style="margin-top:8px">The summary updates with every input: weights, tonnes a week, weeks, price, cost per tonne, fixed costs and stress settings.</p>
+</aside>
+</main>
+
+<script>
+// ---------- Downloaded data (Trade Map 2025 / MacMap 2026) ----------
+const RIVALS=[ // world share %, UV $/t, RCA, ESI with India
+ {n:'South Africa',v:1793.6,s:31.81,uv:1015,rca:69.4,esi:51.0},
+ {n:'Kazakhstan',v:1648.0,s:29.23,uv:1358,rca:94.0,esi:35.8},
+ {n:'India',v:527.9,s:9.36,uv:1182,rca:5.3,esi:100,me:1},
+ {n:'Finland',v:373.9,s:6.63,uv:1147,rca:20.1,esi:57.7},
+ {n:'Zimbabwe',v:367.0,s:6.51,uv:850,rca:170.8,esi:16.7}];
+const IMPORTERS=[ // $m 2025, growth 21-25 %/yr, UV $/t, India share %, series 2021-25 $m
+ {n:'China',v:2697.4,g:-1,uv:1103,ind:5.59,ts:[3318,3151,3979,4412,2697]},
+ {n:'Japan',v:792.3,g:-9,uv:1564,ind:7.16,ts:[1023,1158,880,765,792]},
+ {n:'Korea, Rep.',v:517.4,g:-7,uv:1207,ind:38.16,ts:[662,624,567,500,517]},
+ {n:'USA',v:455.7,g:-12,uv:1301,ind:3.47,ts:[634,1032,525,564,456]},
+ {n:'Indonesia',v:449.8,g:-31,uv:1057,ind:0.35,ts:[2003,2239,1158,1086,450]},
+ {n:'Belgium',v:257.9,g:-16,uv:1173,ind:0.23,ts:[491,493,385,317,258]},
+ {n:'Netherlands',v:170.7,g:20,uv:1286,ind:7.55,ts:[54,229,186,143,171]},
+ {n:'Chinese Taipei',v:80.5,g:-23,uv:1221,ind:32.21,ts:[231,214,110,133,80]}];
+const MARKETS=[ // shortlist; t = import tonnes 2025; access/route judged scores
+ {k:'China',v:2697.4,g:-1,uv:1103,ind:5.59,t:2445674,acc:3,route:5},
+ {k:'Japan',v:792.3,g:-9,uv:1564,ind:7.16,t:506590,acc:4,route:4},
+ {k:'Korea, Rep.',v:517.4,g:-7,uv:1207,ind:38.16,t:428790,acc:5,route:4},
+ {k:'USA',v:455.7,g:-12,uv:1301,ind:3.47,t:350106,acc:1,route:2},
+ {k:'Netherlands (EU)',v:170.7,g:20,uv:1286,ind:7.55,t:132750,acc:1,route:2}];
+const RULES={size:[0,100,250,500,1000],growth:[-999,-15,-8,0,10],price:[0,1100,1200,1300,1450],foot:[0,2,5,10,25]};
+const ACCESS={
+ 'China':{tar:[['India','0% MFN'],['South Africa','0% MFN'],['Kazakhstan','0% MFN']],rem:'None',ntm:4,ntmTxt:'TBT rules on production processes; import licensing linked to TBT; product-quality requirements; an investment-related measure.',route:'Paradip &rarr; Malacca &rarr; Shanghai/Tianjin, ~12-14 days.',sup:'Kazakhstan 49%, South Africa 33%, Zimbabwe 10%, India 5.6%'},
+ 'Japan':{tar:[['India','0% MFN'],['South Africa','0% MFN'],['Kazakhstan','0% MFN']],rem:'None',ntm:0,ntmTxt:'None recorded by UNCTAD for this line. In practice: buyer chemistry spec (JIS G 2303) and lot certificates.',route:'Paradip &rarr; Malacca &rarr; Kobe/Chiba, ~16-18 days.',sup:'Kazakhstan 58%, South Africa 26%, India 7.2%'},
+ 'Korea, Rep.':{tar:[['India','0% (India-Korea CEPA; MFN 2%)'],['South Africa','2% MFN'],['Kazakhstan','2% MFN']],rem:'None',ntm:0,ntmTxt:'None recorded by UNCTAD. The 3 that matter: (1) licensing/origin - CEPA certificate of origin, or the 2% MFN applies; (2) TBT - buyer chemistry spec (ISO 5448 / KS: Cr, C, Si, S, P limits) with lab certificate per lot; (3) SPS - not relevant to the metal, only ISPM-15 treated wooden pallets.',route:'Odisha plant &rarr; rail/road ~120 km &rarr; Paradip &rarr; Malacca &rarr; Busan / Pohang / Gwangyang, ~15-18 days. Avoids Hormuz and the Red Sea.',sup:'South Africa 39%, India 38%, Kazakhstan 18%'},
+ 'USA':{tar:[['India','1.9% MFN'],['South Africa','0% (AGOA/GSP)'],['Kazakhstan','1.9% MFN']],rem:'None on 720241',ntm:6,ntmTxt:'SPS rules on packaging (wood treatment), traceability, licensing. Plus US extra tariffs on Indian goods (18% since Feb 2026): coverage of ferro-chrome to be verified.',route:'Paradip &rarr; Suez or Cape &rarr; US Gulf/East Coast, ~35-40 days.',sup:'South Africa 39%, Finland 26%, Kazakhstan 22%, India 3.5%'},
+ 'Netherlands (EU)':{tar:[['India','4% MFN'],['South Africa','0% (EU-SADC EPA)'],['Kazakhstan','4% MFN']],rem:'None (EU 2025 ferro-alloy safeguard excludes FeCr)',ntm:1,ntmTxt:'Product-quality requirement; plus EU CBAM carbon reporting/cost from 2026 (appears to cover 7202 41).',route:'Paradip &rarr; Red Sea/Suez or Cape &rarr; Rotterdam, ~25-35 days.',sup:'Finland 52%, Kazakhstan 15%, Turkiye 12%, India 7.6%'}};
+const COSTBUILD=[['Chrome ore, t per t',2.5,21800],['Power, kWh per t (captive)',4500,4.5],['Reductant coke, t per t',0.55,28000],['Fluxes, paste, consumables',1,4500],['Variable labour',1,2500],['Inland freight + port to FOB',1,2500]];
+const PRESETS={'Base':[20,15,20,15,20,10],'Size-seeker':[40,10,15,10,15,10],'Risk-averse':[10,10,15,10,30,25],'Growth-seeker':[15,35,15,10,15,10],'Margin-seeker':[10,10,40,10,20,10]};
+const CRIT=['Size','Growth','Price','Foothold','Access','Route risk'];
+const CHECKS=['CEPA certificate of origin process set up','Buyer chemistry spec agreed (Cr, C, Si, S, P)','Accredited lab test per lot','Container/break-bulk booking at Paradip','ISPM-15 pallets and packing list','Quarterly price-indexed contract signed'];
+const DEF={w:[20,15,20,15,20,10],tpw:450,wks:48,price:1250,fx:88,cost:99650,fixed:15,sP:1163,sC:7700,sV:20,rcaP:9.36,rcaT:1.753,chk:[true,true,false,false,false,false],acc:null};
+let S=JSON.parse(JSON.stringify(DEF));
+
+const $=id=>document.getElementById(id);
+const f0=x=>Math.round(x).toLocaleString('en-IN');
+const usd=x=>'$'+(Math.abs(x)>=1e6?(x/1e6).toFixed(1)+' m':Math.round(x).toLocaleString('en-US'));
+const cr=x=>(x<0?'-':'')+'INR '+Math.abs(x).toFixed(1)+' cr';
+const band=(x,th)=>{let s=1;th.forEach((t,i)=>{if(x>=t)s=i+1});return s};
+function scores(m){return[band(m.v,RULES.size),band(m.g,RULES.growth),band(m.uv,RULES.price),band(m.ind,RULES.foot),m.acc,m.route]}
+const wsum=(sc,w)=>sc.reduce((a,s,i)=>a+s*w[i],0)/w.reduce((a,b)=>a+b,0);
+
+function build(){
+ // rivals table
+ const mx=Math.max(...RIVALS.map(r=>r.s));
+ $('rivTbl').innerHTML='<tr><th>Exporter</th><th>Exports $m</th><th>World share</th><th style="width:22%"></th><th>Unit value $/t</th><th>RCA</th><th>ESI with India</th></tr>'+RIVALS.map(r=>`<tr class="${r.me?'india':''}"><td>${r.n}</td><td>${f0(r.v)}</td><td>${r.s.toFixed(1)}%</td><td><div class="bar ${r.me?'i':'r'}" style="width:${r.s/mx*100}%"></div></td><td>${f0(r.uv)}</td><td>${r.rca.toFixed(1)}</td><td>${r.me?'-':r.esi.toFixed(1)}</td></tr>`).join('');
+ const mi=Math.max(...IMPORTERS.map(r=>r.v));
+ $('impTbl').innerHTML='<tr><th>Importer</th><th>Imports $m</th><th style="width:18%"></th><th>Growth %/yr</th><th>Price $/t</th><th>India share</th><th>2021-25 trend</th></tr>'+IMPORTERS.map(r=>`<tr><td>${r.n}</td><td>${f0(r.v)}</td><td><div class="bar" style="width:${r.v/mi*100}%"></div></td><td>${r.g>0?'+':''}${r.g}</td><td>${f0(r.uv)}</td><td>${r.ind.toFixed(1)}%</td><td>${spark(r.ts)}</td></tr>`).join('');
+ $('presets').innerHTML=Object.keys(PRESETS).map(p=>`<button data-p="${p}" style="margin:0 4px 4px 0">${p}</button>`).join('');
+ $('presets').onclick=e=>{const p=e.target.dataset.p;if(p){S.w=PRESETS[p].slice();syncInputs();calc()}};
+ $('wts').innerHTML=CRIT.map((c,i)=>`<label>${c}</label><div class="row"><input type="range" min="0" max="50" step="1" data-w="${i}"><output id="wO${i}"></output></div>`).join('');
+ $('wts').oninput=e=>{const i=e.target.dataset.w;if(i!==undefined){S.w[i]=+e.target.value;calc()}};
+ $('costTbl').innerHTML='<tr><th>Item</th><th>Qty</th><th>Rate INR</th><th>INR/t</th></tr>'+COSTBUILD.map((c,i)=>`<tr><td>${c[0]}</td><td><input type="number" data-cq="${i}" value="${c[1]}" step="any" style="width:70px"></td><td><input type="number" data-cr="${i}" value="${c[2]}" step="any" style="width:80px"></td><td id="cb${i}"></td></tr>`).join('')+'<tr><td><b>Total</b></td><td></td><td></td><td id="cbT"></td></tr>';
+ $('costTbl').oninput=calcBuild; calcBuild();
+ $('useBuild').onclick=()=>{S.cost=Math.round(buildTotal());syncInputs();calc()};
+ $('chk').innerHTML=CHECKS.map((c,i)=>`<li><label style="color:var(--ink);font-size:14px;margin:0"><input type="checkbox" data-c="${i}"> ${c}</label></li>`).join('');
+ $('chk').onchange=e=>{const i=e.target.dataset.c;if(i!==undefined){S.chk[i]=e.target.checked;calc()}};
+ $('accBtns').innerHTML=MARKETS.map(m=>`<button data-m="${m.k}" style="margin:0 6px 6px 0">${m.k}</button>`).join('');
+ $('accBtns').onclick=e=>{const m=e.target.dataset.m;if(m){S.acc=m;calc()}};
+ const bind=(id,key)=>$(id).addEventListener('input',e=>{S[key]=+e.target.value;calc()});
+ [['tpw','tpw'],['wks','wks'],['price','price'],['fx','fx'],['cost','cost'],['fixed','fixed'],['sP','sP'],['sC','sC'],['sV','sV'],['rcaP','rcaP'],['rcaT','rcaT']].forEach(a=>bind(...a));
+ $('reset').onclick=()=>{S=JSON.parse(JSON.stringify(DEF));COSTBUILD.forEach((c,i)=>{document.querySelector(`[data-cq="${i}"]`).value=c[1];document.querySelector(`[data-cr="${i}"]`).value=c[2]});calcBuild();syncInputs();calc()};
+ syncInputs(); calc();
+}
+function spark(ts){const mx=Math.max(...ts),w=90,h=24;const pts=ts.map((v,i)=>`${i*(w/(ts.length-1))},${h-2-(v/mx)*(h-4)}`).join(' ');return `<svg width="${w}" height="${h}" aria-label="2021-2025 trend"><polyline fill="none" stroke="#1d4e89" stroke-width="2" points="${pts}"/></svg>`}
+function buildTotal(){let t=0;COSTBUILD.forEach((c,i)=>{const q=+document.querySelector(`[data-cq="${i}"]`).value,r=+document.querySelector(`[data-cr="${i}"]`).value;t+=q*r});return t}
+function calcBuild(){COSTBUILD.forEach((c,i)=>{const q=+document.querySelector(`[data-cq="${i}"]`).value,r=+document.querySelector(`[data-cr="${i}"]`).value;$('cb'+i).textContent=f0(q*r)});$('cbT').textContent='INR '+f0(buildTotal())}
+function syncInputs(){['tpw','wks','price','fx','cost','fixed','sP','sC','sV','rcaP','rcaT'].forEach(k=>$(k).value=S[k]);document.querySelectorAll('[data-w]').forEach(el=>el.value=S.w[el.dataset.w]);document.querySelectorAll('[data-c]').forEach(el=>el.checked=S.chk[el.dataset.c])}
+
+function calc(){
+ // step 2
+ const rca=S.rcaP/S.rcaT; $('rcaOut').textContent=isFinite(rca)?rca.toFixed(1):'-';
+ $('rcaBand').innerHTML=rca>4?'<span class="pill ok">Strong (&gt; 4)</span>':rca>2?'<span class="pill mid">Medium (2-4)</span>':rca>1?'<span class="pill mid">Weak (1-2)</span>':'<span class="pill bad">No advantage</span>';
+ // step 4
+ S.w.forEach((w,i)=>$('wO'+i).textContent=(w/S.w.reduce((a,b)=>a+b,0)*100||0).toFixed(0)+'%');
+ const tot=S.w.reduce((a,b)=>a+b,0)||1;
+ const res=MARKETS.map(m=>({m,sc:scores(m),t:wsum(scores(m),S.w.map(x=>x||0))}));
+ const best=res.reduce((a,b)=>b.t>a.t?b:a);
+ const second=res.filter(r=>r!==best).reduce((a,b)=>b.t>a.t?b:a);
+ $('scTbl').innerHTML='<tr><th>Criterion</th>'+MARKETS.map(m=>`<th>${m.k.replace(' (EU)','').replace(', Rep.','')}</th>`).join('')+'</tr>'+CRIT.map((c,i)=>`<tr><td>${c}</td>${res.map(r=>`<td>${r.sc[i]}</td>`).join('')}</tr>`).join('')+`<tr class="win"><td>Weighted score</td>${res.map(r=>`<td style="${r===best?'color:#0b6e4f':''}">${r.t.toFixed(2)}</td>`).join('')}</tr>`;
+ $('winBox').innerHTML=`First market: <b>${best.m.k}</b> (${best.t.toFixed(2)}), ahead of ${second.m.k} (${second.t.toFixed(2)}). Plan B: <b>${second.m.k}</b>.`;
+ document.querySelectorAll('#presets button').forEach(b=>b.classList.toggle('on',PRESETS[b.dataset.p].join()==S.w.join()));
+ const P=Object.entries(PRESETS).filter(([k])=>k!=='Base');
+ const rob=P.map(([k,w])=>{const r=MARKETS.map(m=>({k:m.k,t:wsum(scores(m),w)}));return{k,r,win:r.reduce((a,b)=>b.t>a.t?b:a).k}});
+ const wins=rob.filter(x=>x.win===best.m.k).length;
+ $('robTbl').innerHTML='<tr><th>Market</th>'+rob.map(x=>`<th>${x.k}</th>`).join('')+'</tr>'+MARKETS.map((m,j)=>`<tr${m.k===best.m.k?' class="win"':''}><td>${m.k}</td>${rob.map(x=>`<td>${x.r[j].t.toFixed(2)}</td>`).join('')}</tr>`).join('')+'<tr><td><b>Winner</b></td>'+rob.map(x=>`<td><b>${x.win}</b></td>`).join('')+`</tr><tr><td colspan="5" style="text-align:left">${best.m.k} wins <b>${wins} of 4</b> personalities: ${wins>=3?'<span class="pill ok">robust</span>':wins==2?'<span class="pill mid">fragile</span>':'<span class="pill bad">not robust</span>'}</td></tr>`;
+ // step 5
+ const T=S.tpw*S.wks, rev=T*S.price, revINR=rev*S.fx/1e7, pINR=S.price*S.fx, mar=pINR-S.cost, contrib=T*mar/1e7, profit=contrib-S.fixed;
+ const be=mar>0?S.fixed*1e7/mar:Infinity;
+ $('tpwO').textContent=S.tpw; $('wksO').textContent=S.wks; $('priceO').textContent='$'+S.price; $('costO').textContent=f0(S.cost); $('fixedO').textContent=S.fixed;
+ $('buOut').innerHTML=`${f0(S.tpw)} t &times; ${S.wks} weeks = <b>${f0(T)} t</b> &times; $${f0(S.price)} = <b>${usd(rev)}</b> (${cr(revINR)})`;
+ const mk=best.m, ourShare=T/mk.t*100, indT=mk.t*mk.ind/100;
+ const verdict=ourShare<2?'<span class="pill mid">Aim higher (&lt; 2%)</span>':ourShare<=10?'<span class="pill ok">Ambitious but believable (2-10%)</span>':ourShare<=15?'<span class="pill mid">Stretch (10-15%)</span>':'<span class="pill bad">Cut the plan (&gt; 15%)</span>';
+ $('tdOut').innerHTML=`<table><tr><td>${mk.k} imports 2025</td><td>${f0(mk.t)} t (${usd(mk.v*1e6)})</td></tr><tr><td>India's share</td><td>${mk.ind.toFixed(1)}% = ${f0(indT)} t</td></tr><tr><td>Our plan</td><td>${f0(T)} t</td></tr><tr><td>Our share of ${mk.k} imports</td><td><b>${ourShare.toFixed(1)}%</b></td></tr><tr><td>Our plan vs India's current volume there</td><td>${indT>0?(T/indT*100).toFixed(0)+'%':'-'}</td></tr></table>${verdict}`;
+ $('ueOut').innerHTML=`<table><tr><td>Price per tonne</td><td>INR ${f0(pINR)}</td></tr><tr><td>Cost per tonne</td><td>INR ${f0(S.cost)} ($${f0(S.cost/S.fx)})</td></tr><tr><td>Margin per tonne</td><td style="color:${mar<0?'#c8553d':'#0b6e4f'}"><b>INR ${f0(mar)}</b> (${(mar/pINR*100).toFixed(1)}%)</td></tr><tr><td>Break-even</td><td><b>${isFinite(be)?f0(be)+' t':'never'}</b>${isFinite(be)?' = '+(be/T*100).toFixed(0)+'% of plan':''}</td></tr></table>`;
+ const sc=[['Base',T,mar],['Price slump',T,Math.min(S.sP,S.price)*S.fx-S.cost],['Input-cost shock',T,mar-S.sC],['Demand cut',T*(1-S.sV/100),mar]].map(([n,t,m])=>({n,t,m,c:t*m/1e7,p:t*m/1e7-S.fixed}));
+ const worst=Math.min(...sc.slice(1).map(x=>x.p));
+ $('stTbl').innerHTML='<tr><th></th>'+sc.map(x=>`<th>${x.n}</th>`).join('')+'</tr>'+[['Tonnes sold',x=>f0(x.t)],['Margin INR/t',x=>f0(x.m)],['Contribution',x=>cr(x.c)],['Fixed costs',x=>cr(S.fixed)],['Profit',x=>`<b style="color:${x.p<0?'#c8553d':'#0b6e4f'}">${cr(x.p)}</b>`]].map(([l,f])=>`<tr><td>${l}</td>${sc.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`).join('');
+ // step 6
+ const am=S.acc||best.m.k, A=ACCESS[am];
+ document.querySelectorAll('#accBtns button').forEach(b=>b.classList.toggle('on',b.dataset.m===am));
+ $('tarTbl').innerHTML=`<tr><th>${am}: exporter</th><th>Applied tariff 2026</th></tr>`+A.tar.map(t=>`<tr class="${t[0]=='India'?'india':''}"><td>${t[0]}</td><td>${t[1]}</td></tr>`).join('');
+ $('accText').innerHTML=`<p style="margin:6px 0"><b>Trade remedies:</b> ${A.rem}</p><p style="margin:6px 0"><b>Non-tariff measures:</b> ${A.ntm} recorded. ${A.ntmTxt}</p><p style="margin:6px 0"><b>Route:</b> ${A.route}</p><p style="margin:6px 0"><b>Current suppliers:</b> ${A.sup}</p>`;
+ const ready=S.chk.filter(Boolean).length/CHECKS.length*100;
+ $('readyOut').innerHTML=`Ready for the border: <b>${ready.toFixed(0)}%</b>`;
+ // KPIs + summary
+ const k=[['First market',best.m.k],['Edge (RCA, price vs world)',`${rca.toFixed(1)} &middot; 1.0x`],['Tonnes in year 1',f0(T)],['Export revenue',usd(rev)],['Profit (base)',cr(profit),profit<0],['Break-even',isFinite(be)?f0(be)+' t':'never',!isFinite(be)],['Worst-case profit',cr(worst),worst<0],['Ready for the border',ready.toFixed(0)+'%']];
+ $('kpis').innerHTML=k.map(x=>`<div class="kpi ${x[2]?'neg':''}"><b>${x[1]}</b><span>${x[0]}</span></div>`).join('');
+ const cl=v=>v<0?'neg':'pos';
+ $('summary').innerHTML=`<h3>Plan summary (live)</h3>
+ <div class="it"><span>Chosen market</span><b>${best.m.k}</b></div>
+ <div class="it"><span>Plan B</span><b>${second.m.k}</b></div>
+ <div class="it"><span>Volume, year 1</span><b>${f0(T)} t</b></div>
+ <div class="it"><span>Share of market imports</span><b>${ourShare.toFixed(1)}%</b></div>
+ <div class="it"><span>Revenue</span><b>${usd(rev)}<br><span style="font-weight:400;font-size:12px">${cr(revINR)}</span></b></div>
+ <div class="it"><span>Margin per tonne</span><b class="${cl(mar)}">INR ${f0(mar)}</b></div>
+ <div class="it"><span>Profit (base)</span><b class="${cl(profit)}">${cr(profit)}</b></div>
+ <div class="it"><span>Break-even</span><b>${isFinite(be)?f0(be)+' t':'never'}</b></div>
+ <div class="it"><span>Worst-case profit</span><b class="${cl(worst)}">${cr(worst)}</b></div>
+ <div class="it" style="border:0"><span>Duty for India there</span><b>${ACCESS[best.m.k].tar[0][1].split(' ')[0]}</b></div>`;
+}
+build();
+</script>
+</body>
+</html>
