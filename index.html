@@ -98,7 +98,7 @@ ul.chk li{padding:3px 0}
   <h2><span class="step">2</span>Does India have an edge?</h2>
   <p class="q">Revealed comparative advantage, price position and rivals.</p>
   <div class="grid3">
-    <div class="box"><span class="note">India's world exports 2025</span><div class="big">$528 m</div>9.4% of world, rank <b>#3</b> of 101 exporters</div>
+    <div class="box"><span class="note">India's world exports 2025</span><div class="big">$528 m</div>9.4% of world, rank <b>#3</b> of 45 exporting countries</div>
     <div class="box"><span class="note">RCA (Balassa)</span><div class="big" id="rcaOut">5.3</div><span id="rcaBand"></span>
       <label>India share of world 720241 exports (%) <input type="number" id="rcaP" step="0.01"></label>
       <label>India share of all world exports (%) <input type="number" id="rcaT" step="0.01"></label></div>
@@ -213,7 +213,7 @@ ul.chk li{padding:3px 0}
       <li><b>EU:</b> stay out until the 4% duty gap (South Africa and Finland pay 0%) and CBAM carbon cost are priced in.</li>
     </ul>
   </div>
-  <div class="src">Source: ITC Market Access Map, applied tariffs 2026, trade remedies, NTMs (UNCTAD data); EU Reg. 2025/2351 (ferro-alloy safeguard excludes FeCr); Cogoport indicative India-Busan transit 17-18 days.</div>
+  <div class="src">Source: ITC Market Access Map, applied tariffs 2026, trade remedies, NTMs (UNCTAD data); EU Reg. 2025/2351 (ferro-alloy safeguard covers CN 7202 11/19/21/29/30/99 30 only, not FeCr); CBAM Reg. 2023/956 Annex I; Cogoport indicative India-Busan transit 17-18 days.</div>
 </section>
 <p class="note">Prototype by Naman Garg (DM272055) for GLIM Trade Analytics. Market data downloaded 3 Dec 2026; cost items marked as assumptions are estimates and must be verified before quoting a buyer.</p>
 </div>
@@ -242,18 +242,18 @@ const IMPORTERS=[ // $m 2025, growth 21-25 %/yr, UV $/t, India share %, series 2
  {n:'Netherlands',v:170.7,g:20,uv:1286,ind:7.55,ts:[54,229,186,143,171]},
  {n:'Chinese Taipei',v:80.5,g:-23,uv:1221,ind:32.21,ts:[231,214,110,133,80]}];
 const MARKETS=[ // shortlist; t = import tonnes 2025; access/route judged scores
- {k:'China',v:2697.4,g:-1,uv:1103,ind:5.59,t:2445674,acc:3,route:5},
- {k:'Japan',v:792.3,g:-9,uv:1564,ind:7.16,t:506590,acc:4,route:4},
- {k:'Korea, Rep.',v:517.4,g:-7,uv:1207,ind:38.16,t:428790,acc:5,route:4},
- {k:'USA',v:455.7,g:-12,uv:1301,ind:3.47,t:350106,acc:1,route:2},
- {k:'Netherlands (EU)',v:170.7,g:20,uv:1286,ind:7.55,t:132750,acc:1,route:2}];
+ {k:'China',v:2697.4,g:-1,uv:1103,ind:5.59,t:2445674,indT:131457,acc:3,route:5},
+ {k:'Japan',v:792.3,g:-9,uv:1564,ind:7.16,t:506590,indT:39670,acc:4,route:4},
+ {k:'Korea, Rep.',v:517.4,g:-7,uv:1207,ind:38.16,t:428790,indT:151747,acc:5,route:4},
+ {k:'USA',v:455.7,g:-12,uv:1301,ind:3.47,t:350106,indT:12559,acc:1,route:2},
+ {k:'Netherlands (EU)',v:170.7,g:20,uv:1286,ind:7.55,t:132750,indT:10740,acc:1,route:2}];
 const RULES={size:[0,100,250,500,1000],growth:[-999,-15,-8,0,10],price:[0,1100,1200,1300,1450],foot:[0,2,5,10,25]};
 const ACCESS={
  'China':{tar:[['India','0% MFN'],['South Africa','0% MFN'],['Kazakhstan','0% MFN']],rem:'None',ntm:4,ntmTxt:'TBT rules on production processes; import licensing linked to TBT; product-quality requirements; an investment-related measure.',route:'Paradip &rarr; Malacca &rarr; Shanghai/Tianjin, ~12-14 days.',sup:'Kazakhstan 49%, South Africa 33%, Zimbabwe 10%, India 5.6%'},
  'Japan':{tar:[['India','0% MFN'],['South Africa','0% MFN'],['Kazakhstan','0% MFN']],rem:'None',ntm:0,ntmTxt:'None recorded by UNCTAD for this line. In practice: buyer chemistry spec (JIS G 2303) and lot certificates.',route:'Paradip &rarr; Malacca &rarr; Kobe/Chiba, ~16-18 days.',sup:'Kazakhstan 58%, South Africa 26%, India 7.2%'},
  'Korea, Rep.':{tar:[['India','0% (India-Korea CEPA; MFN 2%)'],['South Africa','2% MFN'],['Kazakhstan','2% MFN']],rem:'None',ntm:0,ntmTxt:'None recorded by UNCTAD. The 3 that matter: (1) licensing/origin - CEPA certificate of origin, or the 2% MFN applies; (2) TBT - buyer chemistry spec (ISO 5448 / KS: Cr, C, Si, S, P limits) with lab certificate per lot; (3) SPS - not relevant to the metal, only ISPM-15 treated wooden pallets.',route:'Odisha plant &rarr; rail/road ~120 km &rarr; Paradip &rarr; Malacca &rarr; Busan / Pohang / Gwangyang, ~15-18 days. Avoids Hormuz and the Red Sea.',sup:'South Africa 39%, India 38%, Kazakhstan 18%'},
- 'USA':{tar:[['India','1.9% MFN'],['South Africa','0% (AGOA/GSP)'],['Kazakhstan','1.9% MFN']],rem:'None on 720241',ntm:6,ntmTxt:'SPS rules on packaging (wood treatment), traceability, licensing. Plus US extra tariffs on Indian goods (18% since Feb 2026): coverage of ferro-chrome to be verified.',route:'Paradip &rarr; Suez or Cape &rarr; US Gulf/East Coast, ~35-40 days.',sup:'South Africa 39%, Finland 26%, Kazakhstan 22%, India 3.5%'},
- 'Netherlands (EU)':{tar:[['India','4% MFN'],['South Africa','0% (EU-SADC EPA)'],['Kazakhstan','4% MFN']],rem:'None (EU 2025 ferro-alloy safeguard excludes FeCr)',ntm:1,ntmTxt:'Product-quality requirement; plus EU CBAM carbon reporting/cost from 2026 (appears to cover 7202 41).',route:'Paradip &rarr; Red Sea/Suez or Cape &rarr; Rotterdam, ~25-35 days.',sup:'Finland 52%, Kazakhstan 15%, Turkiye 12%, India 7.6%'}};
+ 'USA':{tar:[['India','1.9% MFN'],['South Africa','0% (AGOA/GSP)'],['Kazakhstan','1.9% MFN']],rem:'None on 720241',ntm:6,ntmTxt:'SPS treatment rules (packaging), traceability, and a prohibition-type measure for non-economic reasons (applies to all goods). US duties on Indian goods changed repeatedly in 2025-26 (IEEPA tariffs struck down; 10% Section 301 duty since Jul 2026; up to 25% more proposed Nov 2026): coverage of ferro-chrome to be verified.',route:'Paradip &rarr; Suez or Cape &rarr; US Gulf/East Coast, ~35-40 days.',sup:'South Africa 39%, Finland 26%, Kazakhstan 22%, India 3.5%'},
+ 'Netherlands (EU)':{tar:[['India','4% MFN'],['South Africa','0% (EU-SADC EPA)'],['Kazakhstan','4% MFN']],rem:'None (EU 2025 ferro-alloy safeguard excludes FeCr)',ntm:1,ntmTxt:'Product-quality requirement; plus EU CBAM carbon cost from 2026: CBAM Annex I (Reg. 2023/956) covers chapter 72 except listed alloys, and ferro-chromium is not excepted.',route:'Paradip &rarr; Red Sea/Suez or Cape &rarr; Rotterdam, ~25-35 days.',sup:'Finland 52%, Kazakhstan 15%, Turkiye 12%, India 7.6%'}};
 const COSTBUILD=[['Chrome ore, t per t',2.5,21800],['Power, kWh per t (captive)',4500,4.5],['Reductant coke, t per t',0.55,28000],['Fluxes, paste, consumables',1,4500],['Variable labour',1,2500],['Inland freight + port to FOB',1,2500]];
 const PRESETS={'Base':[20,15,20,15,20,10],'Size-seeker':[40,10,15,10,15,10],'Risk-averse':[10,10,15,10,30,25],'Growth-seeker':[15,35,15,10,15,10],'Margin-seeker':[10,10,40,10,20,10]};
 const CRIT=['Size','Growth','Price','Foothold','Access','Route risk'];
@@ -318,9 +318,9 @@ function calc(){
  const be=mar>0?S.fixed*1e7/mar:Infinity;
  $('tpwO').textContent=S.tpw; $('wksO').textContent=S.wks; $('priceO').textContent='$'+S.price; $('costO').textContent=f0(S.cost); $('fixedO').textContent=S.fixed;
  $('buOut').innerHTML=`${f0(S.tpw)} t &times; ${S.wks} weeks = <b>${f0(T)} t</b> &times; $${f0(S.price)} = <b>${usd(rev)}</b> (${cr(revINR)})`;
- const mk=best.m, ourShare=T/mk.t*100, indT=mk.t*mk.ind/100;
+ const mk=best.m, ourShare=T/mk.t*100, indT=mk.indT;
  const verdict=ourShare<2?'<span class="pill mid">Aim higher (&lt; 2%)</span>':ourShare<=10?'<span class="pill ok">Ambitious but believable (2-10%)</span>':ourShare<=15?'<span class="pill mid">Stretch (10-15%)</span>':'<span class="pill bad">Cut the plan (&gt; 15%)</span>';
- $('tdOut').innerHTML=`<table><tr><td>${mk.k} imports 2025</td><td>${f0(mk.t)} t (${usd(mk.v*1e6)})</td></tr><tr><td>India's share</td><td>${mk.ind.toFixed(1)}% = ${f0(indT)} t</td></tr><tr><td>Our plan</td><td>${f0(T)} t</td></tr><tr><td>Our share of ${mk.k} imports</td><td><b>${ourShare.toFixed(1)}%</b></td></tr><tr><td>Our plan vs India's current volume there</td><td>${indT>0?(T/indT*100).toFixed(0)+'%':'-'}</td></tr></table>${verdict}`;
+ $('tdOut').innerHTML=`<table><tr><td>${mk.k} imports 2025</td><td>${f0(mk.t)} t (${usd(mk.v*1e6)})</td></tr><tr><td>India's share (by value)</td><td>${mk.ind.toFixed(1)}% = ${f0(indT)} t*</td></tr><tr><td>Our plan</td><td>${f0(T)} t</td></tr><tr><td>Our share of ${mk.k} imports</td><td><b>${ourShare.toFixed(1)}%</b></td></tr><tr><td>Our plan vs India's current volume there</td><td>${indT>0?(T/indT*100).toFixed(0)+'%':'-'}</td></tr></table>${verdict}<p class="note">*India's tonnes as reported by the importer (value x share / India's unit value there). Mirror check for Korea: India reports 146,729 t ($171 m) exported; Korea reports 151,747 t ($197 m) imported from India. The value gap is mostly CIF vs FOB pricing.</p>`;
  $('ueOut').innerHTML=`<table><tr><td>Price per tonne</td><td>INR ${f0(pINR)}</td></tr><tr><td>Cost per tonne</td><td>INR ${f0(S.cost)} ($${f0(S.cost/S.fx)})</td></tr><tr><td>Margin per tonne</td><td style="color:${mar<0?'#c8553d':'#0b6e4f'}"><b>INR ${f0(mar)}</b> (${(mar/pINR*100).toFixed(1)}%)</td></tr><tr><td>Break-even</td><td><b>${isFinite(be)?f0(be)+' t':'never'}</b>${isFinite(be)?' = '+(be/T*100).toFixed(0)+'% of plan':''}</td></tr></table>`;
  const sc=[['Base',T,mar],['Price slump',T,Math.min(S.sP,S.price)*S.fx-S.cost],['Input-cost shock',T,mar-S.sC],['Demand cut',T*(1-S.sV/100),mar]].map(([n,t,m])=>({n,t,m,c:t*m/1e7,p:t*m/1e7-S.fixed}));
  const worst=Math.min(...sc.slice(1).map(x=>x.p));
